@@ -2,10 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lightvessel.lenia.tech/</loc></url>
   <url><loc>https://lightvessel.lenia.tech/zh/</loc></url>
-  <url><loc>https://lightvessel.lenia.tech/ai-companion/</loc></url>
-  <url><loc>https://lightvessel.lenia.tech/zh/ai-companion/</loc></url>
-  <url><loc>https://lightvessel.lenia.tech/mood-tracker/</loc></url>
-  <url><loc>https://lightvessel.lenia.tech/zh/mood-tracker/</loc></url>
+  <url><loc>https://lightvessel.lenia.tech/ai-companion/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/ai-companion/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/mood-tracker/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/mood-tracker/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://lightvessel.lenia.tech/guided-breathing/</loc></url>
   <url><loc>https://lightvessel.lenia.tech/zh/guided-breathing/</loc></url>
   <url><loc>https://lightvessel.lenia.tech/privacy.html</loc></url>
@@ -14,8 +14,8 @@
   <url><loc>https://lightvessel.lenia.tech/zh/terms.html</loc></url>
   <url><loc>https://lightvessel.lenia.tech/support.html</loc></url>
   <url><loc>https://lightvessel.lenia.tech/zh/support.html</loc></url>
-  <url><loc>https://lightvessel.lenia.tech/guides/mood-journal-prompts/</loc></url>
-  <url><loc>https://lightvessel.lenia.tech/zh/guides/mood-journal-prompts/</loc></url>
+  <url><loc>https://lightvessel.lenia.tech/guides/mood-journal-prompts/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/guides/mood-journal-prompts/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://lightvessel.lenia.tech/guides/mood-check-in/</loc></url>
   <url><loc>https://lightvessel.lenia.tech/zh/guides/mood-check-in/</loc></url>
   <url><loc>https://lightvessel.lenia.tech/guides/conversation-modes/</loc></url>
@@ -32,4 +32,14 @@
   <url><loc>https://lightvessel.lenia.tech/zh/guides/vent-without-advice/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://lightvessel.lenia.tech/zh/guides/journal-without-words/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://lightvessel.lenia.tech/zh/guides/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/guides/overthinking-at-night/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/guides/vent-without-judgment/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/guides/i-dont-know-how-i-feel/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/guides/how-to-track-your-mood/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/guides/stop-being-hard-on-yourself/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/guides/overthinking-at-night/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/guides/vent-without-judgment/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/guides/i-dont-know-how-i-feel/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/guides/how-to-track-your-mood/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://lightvessel.lenia.tech/zh/guides/stop-being-hard-on-yourself/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
