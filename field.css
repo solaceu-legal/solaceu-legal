@@ -46,3 +46,30 @@
 .lv-box fieldset+fieldset .lv-opts label{flex-basis:29%}
 @media(min-width:375px) and (max-width:640px){.lv-box fieldset:first-child .lv-opts label{min-width:60px;flex-basis:21%;font-size:14px}.lv-opts span{padding-inline:2px}}
 @media(min-width:641px){.lv-box fieldset:first-child .lv-opts label{min-width:66px;flex-basis:12%}}
+/* Seven-day weather sheet (only used by /tools/seven-day-weather-check-in/) */
+.lv-sheet-wrap{overflow-x:auto;margin:0 0 22px}
+.lv-sheet table,.lv-example{width:100%;border-collapse:collapse;min-width:640px;font-size:15px}
+.lv-sheet caption{text-align:left;font:600 15px/1.5 var(--sans);margin-bottom:12px;color:#d5e7e1}
+.lv-sheet th,.lv-sheet td,.lv-example th,.lv-example td{border:1px solid #295053;padding:9px;text-align:left;vertical-align:top}
+.lv-sheet thead th,.lv-example thead th{font:600 14px/1.4 var(--sans);color:var(--gold)}
+.lv-sheet tbody th{font:600 15px/1.4 var(--sans);white-space:nowrap}
+.lv-sheet input[type=text],.lv-sheet select{display:block;width:100%;min-width:104px;padding:10px 11px;background:#081f23;border:1px solid #507072;border-radius:10px;color:var(--ink);font:normal 15px/1.45 var(--sans)}
+.lv-sheet tbody th input[type=text]{margin-top:7px;min-width:96px;font-weight:400}
+.lv-sheet input::placeholder{color:#92aaa9}
+.lv-example{color:#c1d3d0}
+@page{margin:14mm}
+@media print{
+ .lv-print-sheet{background:#fff!important;color:#000}
+ .lv-print-sheet .lv-nav,.lv-print-sheet .lv-foot,.lv-print-sheet .lv-no-print,.lv-print-sheet .lv-controls,.lv-print-sheet .lv-result{display:none!important}
+ .lv-print-sheet .lv-shell{width:100%}
+ .lv-print-sheet .lv-body{max-width:none;margin:0}
+ .lv-print-sheet .lv-body p,.lv-print-sheet .lv-body .lv-lead,.lv-print-sheet .lv-body .lv-note,.lv-print-sheet .lv-body .lv-meta{color:#222}
+ .lv-print-sheet .lv-box{background:#fff;border:0;padding:0;margin:14px 0}
+ .lv-print-sheet .lv-sheet-wrap{overflow:visible}
+ .lv-print-sheet .lv-sheet table{min-width:0}
+ .lv-print-sheet .lv-sheet caption{color:#000}
+ .lv-print-sheet .lv-sheet th,.lv-print-sheet .lv-sheet td{border-color:#999}
+ .lv-print-sheet .lv-sheet thead th{color:#000}
+ .lv-print-sheet .lv-sheet input[type=text],.lv-print-sheet .lv-sheet select{background:#fff;color:#000;border-color:#bbb}
+ .lv-print-sheet .lv-sheet input::placeholder{color:#888}
+}

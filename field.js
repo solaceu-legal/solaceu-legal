@@ -2,9 +2,20 @@
  const f=document.querySelector('.lv-box'),box=document.querySelector('.lv-result'),out=box.querySelector('p'),zh=document.documentElement.lang==='zh-Hans',copy=box.querySelector('button'),label=copy.textContent;
  function clear(){out.textContent='';box.hidden=true;copy.textContent=label}
  f.addEventListener('reset',clear);f.addEventListener('input',clear);
+ const printBtn=f.querySelector('[data-print]');if(printBtn)printBtn.addEventListener('click',()=>window.print());
  window.addEventListener('pagehide',()=>f.reset());
  f.addEventListener('submit',e=>{
    e.preventDefault();
+   if(f.dataset.mode==='seven-day'){
+     const labels=zh?['情境','天气','身体感受','后来想到的词']:['Situation','Weather','Body','A word that came later'];
+     const lines=Array.from(f.querySelectorAll('tbody tr'),(tr,i)=>{
+       const v=Array.from(tr.querySelectorAll('input,select'),n=>n.value.trim());
+       const cells=v.slice(1).map((c,j)=>c?labels[j]+' · '+c:'').filter(Boolean);
+       return cells.length?(zh?'第 '+(i+1)+' 天':'Day '+(i+1))+(v[0]?' · '+v[0]:'')+'\n'+cells.join('\n'):'';
+     }).filter(Boolean);
+     out.textContent=lines.length?lines.join('\n\n'):(zh?'这一页还是空白的。可以先打印出来，之后再写。':'This sheet is still blank. You can print it now and write on it later.');
+     box.hidden=false;box.focus();box.scrollIntoView({block:'nearest'});return;
+   }
    const x=Array.from(f.querySelectorAll('input:checked,textarea'),n=>n.value.trim());
    if(f.dataset.mode==='weather'){
      const prompt=zh?['现在有什么可以先放下？','今天有什么值得留住？','哪一刻开始感觉紧绷？','今天哪件事最费力？','哪一个念头可以留到明天？','此刻你能注意到什么细节？']:['What could you put down for a moment?','What would you like to keep from today?','When did you first notice the tension?','What took the most effort today?','Which thought could wait until tomorrow?','What is one detail you can notice right now?'];
